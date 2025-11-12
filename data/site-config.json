@@ -1,0 +1,13 @@
+{
+  "title": "RISHIKA RAVI KUKUTTALA - Professional Portfolio",
+  "description": "Professional portfolio showcasing my work and experience",
+  "author": "RISHIKA RAVI KUKUTTALA",
+  "keywords": "Data Wrangling, Exploratory Data Analysis (EDA), Data Storytelling, KPI Dashboards, Reporting & Automation, Statistical Modeling, Forecasting, A/B Testing, Hypothesis Testing, Regression Analysis, Predictive Analytics, ETL Pipelines, Data Modeling, Data Warehousing, Feature Engineering, Model Evaluation, Cloud & DevOps, Tools & Collaboration, Python, Pandas, NumPy, SQL, R, Scikit-learn, NLP, LLMs (LangChain, RAG), TensorFlow, PyTorch, Power BI, Tableau, Excel (Advanced), DAX, Snowflake, PostgreSQL, MySQL, SQL Server, AWS (S3, EC2, Lambda), Azure, GCP, Docker, Git, CI/CD, ServiceNow, JIRA, Confluence, Bitbucket, LangChain, FAISS, LLM, Excel, AWS, R Studio",
+  "ogImage": "/assets/images/og-image.jpg",
+  "favicon": "/assets/images/favicon.ico",
+  "theme": {
+    "primaryColor": "#3b82f6",
+    "secondaryColor": "#8b5cf6",
+    "accentColor": "#ec4899"
+  }
+}

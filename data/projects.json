@@ -1,0 +1,161 @@
+{
+  "sectionTitle": "Featured Projects",
+  "projects": [
+    {
+      "title": "UTA OIT ServiceNow Ticketing System",
+      "description": "Analyzed ticket patterns in OIT's ServiceNow system, optimizing support workflows and reducing \"bouncing tickets\" by 40% while\nimproving resolution times for recurring issues by 20%.\nCollaborated with IT teams to streamline escalation paths, increasing client satisfaction by 12% and reducing unnecessary ticket\nescalations by 15%.\nImplemented predictive modeling for high-latency tickets, cutting average resolution time by 10% and fostering a more efficient support\nprocess.",
+      "color": "#667eea",
+      "icon": "fas fa-project-diagram",
+      "technologies": [
+        "ServiceNow"
+      ],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/rishika-ravi",
+        "demo": ""
+      },
+      "stats": {}
+    },
+    {
+      "title": "Arlington Accident Analysis",
+      "description": "Analyzed traffic at 200 intersections using 5 key grouping variables and computed accident frequencies over time with R Studio,\ngenerating insights to improve traffic management and safety.\nAggregated and analyzed traffic data to identify the top 10 high-traffic intersections and evaluate vehicle density trends, revealing a 15%\nincrease in peak-hour traffic over the past year.\nCalculated correlation coefficients between vehicle counts and accident occurrences for a statistically significant relationship with a p-\nvalue of less than 0.05.",
+      "color": "#764ba2",
+      "icon": "fas fa-project-diagram",
+      "technologies": [
+        "R Studio"
+      ],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "",
+        "demo": ""
+      },
+      "stats": {}
+    },
+    {
+      "title": "retail-data-analytics-project-python-sql-integration",
+      "description": "Practice repository for exploring advanced features",
+      "color": "#f093fb",
+      "icon": "fab fa-github",
+      "technologies": [
+        "Jupyter Notebook",
+        "Python"
+      ],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/rishika-ravi/retail-data-analytics-project-python-sql-integration",
+        "demo": ""
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "language": "Jupyter Notebook"
+      }
+    },
+    {
+      "title": "mutual-fund-analysis-dashboard-python-powerbi",
+      "description": "Hands-on learning experience with modern frameworks",
+      "color": "#4facfe",
+      "icon": "fab fa-github",
+      "technologies": [
+        "Jupyter Notebook",
+        "HTML"
+      ],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/rishika-ravi/mutual-fund-analysis-dashboard-python-powerbi",
+        "demo": ""
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "language": "Jupyter Notebook"
+      }
+    },
+    {
+      "title": "langchain-rag-retrieval-augmented-generation-for-document-understanding",
+      "description": "Personal development project using industry best practices",
+      "color": "#667eea",
+      "icon": "fab fa-github",
+      "technologies": [
+        "Jupyter Notebook"
+      ],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/rishika-ravi/langchain-rag-retrieval-augmented-generation-for-document-understanding",
+        "demo": ""
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "language": "Jupyter Notebook"
+      }
+    },
+    {
+      "title": "hr-analytics-kpi-dashboard-using-power-bi",
+      "description": "Educational project for mastering software architecture",
+      "color": "#764ba2",
+      "icon": "fab fa-github",
+      "technologies": [],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/rishika-ravi/hr-analytics-kpi-dashboard-using-power-bi",
+        "demo": ""
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "language": ""
+      }
+    },
+    {
+      "title": "sales-insights-data-analysis-using-tableau-and-sql",
+      "description": "Personal project for exploring modern development practices",
+      "color": "#f093fb",
+      "icon": "fab fa-github",
+      "technologies": [],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/rishika-ravi/sales-insights-data-analysis-using-tableau-and-sql",
+        "demo": ""
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "language": ""
+      }
+    },
+    {
+      "title": "testrepo",
+      "description": "GitHub repository: testrepo",
+      "color": "#4facfe",
+      "icon": "fab fa-github",
+      "technologies": [],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/rishika-ravi/testrepo",
+        "demo": ""
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "language": ""
+      }
+    }
+  ]
+}

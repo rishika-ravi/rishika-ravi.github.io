@@ -1,0 +1,25 @@
+{
+  "sectionTitle": "Education",
+  "education": [
+    {
+      "degree": "Masters in Data Science",
+      "institution": "University of Texas at Arlington",
+      "period": "Jan 2023 - Dec 2024",
+      "description": "Masters in Data Science",
+      "achievements": [],
+      "color": "#667eea",
+      "icon": "fas fa-graduation-cap"
+    },
+    {
+      "degree": "Bachelors in Electronics and Communication",
+      "institution": "KS Institute of Technology",
+      "period": "Aug 2018 - Jul 2022",
+      "description": "Bachelors in Electronics and Communication",
+      "achievements": [],
+      "color": "#764ba2",
+      "icon": "fas fa-graduation-cap"
+    }
+  ],
+  "certificationsTitle": "Certifications & Awards",
+  "certifications": []
+}

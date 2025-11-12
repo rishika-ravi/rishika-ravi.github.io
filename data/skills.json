@@ -1,0 +1,55 @@
+{
+  "sectionTitle": "Skills & Technologies",
+  "categories": [
+    {
+      "category": "Technical Skills",
+      "icon": "fas fa-code",
+      "color": "#667eea",
+      "skills": [
+        "Data Wrangling",
+        "Exploratory Data Analysis (EDA)",
+        "Data Storytelling",
+        "KPI Dashboards",
+        "Reporting & Automation",
+        "Statistical Modeling",
+        "Forecasting",
+        "A/B Testing",
+        "Hypothesis Testing",
+        "Regression Analysis",
+        "Predictive Analytics",
+        "ETL Pipelines",
+        "Data Modeling",
+        "Data Warehousing",
+        "Feature Engineering",
+        "Model Evaluation",
+        "Cloud & DevOps",
+        "Tools & Collaboration"
+      ]
+    },
+    {
+      "category": "Tools & Frameworks",
+      "icon": "fas fa-tools",
+      "color": "#764ba2",
+      "skills": [
+        "Power BI",
+        "Tableau",
+        "Excel (Advanced)",
+        "DAX",
+        "Snowflake",
+        "PostgreSQL",
+        "MySQL",
+        "SQL Server",
+        "AWS (S3, EC2, Lambda)",
+        "Azure",
+        "GCP",
+        "Docker",
+        "Git",
+        "CI/CD",
+        "ServiceNow",
+        "JIRA",
+        "Confluence",
+        "Bitbucket"
+      ]
+    }
+  ]
+}
